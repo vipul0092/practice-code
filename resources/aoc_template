@@ -1,10 +1,10 @@
-package code.vipul.aoc2025;
+package code.vipul.aoc2026;
 
 import java.util.*;
 import code.vipul.utils.AoCInputReader;
 
 /**
- * https://adventofcode.com/2025/day/X
+ * https://adventofcode.com/2026/day/X
  */
 public class DayX {
 
