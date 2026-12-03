@@ -4,6 +4,7 @@ package code.vipul;
 import code.vipul.aoc2025.*;
 import code.vipul.aoc2026.Day1;
 import code.vipul.aoc2026.Day2;
+import code.vipul.aoc2026.Day3;
 import code.vipul.leetcode.Game24;
 
 import java.util.Stack;
@@ -26,7 +27,7 @@ public class Main {
         //  TargetSum.solve();
         // CGFinale.solve();
 
-        Day2.solve();
+        Day3.solve();
 
         //Day21.solve();
         // StringMatchingInAnArray.solve();
